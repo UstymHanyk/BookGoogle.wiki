@@ -14,6 +14,8 @@
 ## Frontend повиннен бути реалізований з використанням фреймворку Flask
 # Весь процес пошуку та виведення інформації про книгу повинен виконуватися не довше ніж 5 секунд.
 ==Опис даних, з якими працює програма==
+===Опис даних отриманих з Goodreads API===
+====Пошук книг за назвою, автором, ISBN====
 ├───Name
 └───GoodreadsResponse
     ├───Request
@@ -22,30 +24,37 @@
     │   └───method
     └───search
         ├───query
-        ├───results-start
-        ├───results-end
-        ├───total-results
-        ├───source
-        ├───query-time-seconds
+        ├───results-start (integer)
+        ├───results-end (integer)
+        ├───total-results (integer)
+        ├───source (string)
+        ├───query-time-seconds (real number)
         └───results
+            ├───work
+            │    ├───id (integer)
+            │    ├───books_count (integer)
+            │    ├───ratings_count (integer)
+            │    ├───text_reviews_count (integer)
+            │    ├───original_publication_year (integer)
+            │    ├───original_publication_month (integer)
+            │    ├───original_publication_day (integer)
+            │    ├───average_rating (real number)
+            │    └───best_book
+            │        ├───id (integer)
+            │        ├───title (string)
+            │        ├───author
+            │        │   ├───id (integer)
+            │        │   └───name (string)
+            │        ├───image_url (string)
+            │        └───small_image_url (string)
+            ├───work
+            │   ...
+            ├───work
+            │   ...
+            ...
             └───work
-                 ├───id type="integer">2409320
-                 ├───books_count type="integer">7741
-                 ├───ratings_count type="integer">491697
-                 ├───text_reviews_count type="integer">16607
-                 ├───original_publication_year type="integer">1851
-                 ├───original_publication_month - month of publication (integer)
-                 ├───original_publication_day - day of publication (integer)
-                 ├───average_rating>3.51
-                 └───best_book type="Book">
-                     ├───id type="integer">153747</id>
-                     ├───title>Moby-Dick or, the Whale</title>
-                     ├───author
-                     │   ├───id type="integer">1624</id>
-                     │   └───name>Herman Melville</name>
-                     ├───image_url
-                     ├───image_url  
-                     └───small_image_url
+                ...
+
 
 ==Можливості бібліотек, які використовуватимуться для роботи з даними==
 ==Структури даних стандартної бібліотеки та рекомандації по їх підбору==
