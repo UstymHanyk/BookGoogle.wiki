@@ -105,11 +105,14 @@
 * Об'єкт класу Element є iterable. Тобто можна пройтися по всіх дітях XML-елементу за допомогою циклу for.
 * Іншим способом доступитися до дітей XML-елементу є індексування. Наприклад, <code>element[0]</code> поверне першу дитину XML-елемента.
 * Метод екземляру iter класу Element повертає ітератор, щоб пройтися по всіх нащадках XML-елементу. Наприклад, <code>list(element.iter())</code> поверне список всіх нащадків element.
+* Метод екземляру find класу Element дозволяє знайти дитину XML-елемента з вказаною назвою тега. Наприклад, <code>element.find("some_name_of_tag")</code> поверне об'єкт класу Element, що є дитиною element та має назву "some_name_of_tag"
+* Щоб знайти всіх дітей element за назвою тега, потрібно використати метод findall. Наприклад, <code>element.findall('some_name_of_tag')</code> повертає список всіх тегів, які є дітьми element і мають назву 'some_name_of_tag'.
 * Доступитися до атрибута XML-елементу можна використовуючи метод Element.get. Наприклад, <code>element.get('type', 'no type')</code> поверне значення атрибуту type, якщо він існує, інакше поверне стрічку 'no type'.
-* Щоб доступитися до тексту, що міститься у вмісті XML-елементу, потрібно скоритсатися атрибутом text об'єкта класу Element.
+* Щоб доступитися (змінити чи просто отримати) до тексту, що міститься у вмісті XML-елементу, потрібно скористатися атрибутом text об'єкта класу Element.
 ====Збереження XML-даних====
 * Щоб записати XML-дані, що містяться в об'єкті ElementTree, можна скористатися методом write. Наприклад, <code>tree.write('output.xml')</code> запише XML-дані в файл з назвою 'output.xml'.
 * Якщо ж замість об'єкта класу ElementTree, в нас є об'єкт класу Element, то <code>tree = ElementTree(element)</code> створить дерево, коренем якого є element, а <code>tree.write('output.xml')</code> запише це дерево в файл.
+
 ==Структури даних стандартної бібліотеки та рекомандації по їх підбору==
 див. <a href="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png">data_types.png</a> в images
 <img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png" />
