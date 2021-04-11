@@ -118,5 +118,5 @@
 * Якщо ж замість об'єкта класу ElementTree, в нас є об'єкт класу Element, то <code>tree = ElementTree(element)</code> створить дерево, коренем якого є element, а <code>tree.write('output.xml')</code> запише це дерево в файл.
 
 ==Структури даних стандартної бібліотеки та рекомандації по їх підбору==
-див. <a href="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png">data_types.png</a> в images
+* List - структура даних, яка містить впорядкований набір елементів.
 <img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png" />
