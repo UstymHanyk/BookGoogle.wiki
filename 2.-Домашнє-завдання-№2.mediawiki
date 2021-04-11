@@ -116,6 +116,26 @@
 ====Збереження XML-даних====
 * Щоб записати XML-дані, що містяться в об'єкті ElementTree, можна скористатися методом write. Наприклад, <code>tree.write('output.xml')</code> запише XML-дані в файл з назвою 'output.xml'.
 * Якщо ж замість об'єкта класу ElementTree, в нас є об'єкт класу Element, то <code>tree = ElementTree(element)</code> створить дерево, коренем якого є element, а <code>tree.write('output.xml')</code> запише це дерево в файл.
+===Огляд модуля JSON===
+Модуль JSON позволяє кодувати і декодувати данні в зручному форматі.
+* json.dump (obj, fp, skipkeys = False, ensure_ascii = True, check_circular = True, allow_nan = True, cls = None, indent = None, separators = None, default = None, sort_keys = False, ** kw) - серіалізуются obj як форматований JSON потік в fp.
+** Якщо skipkeys = True, то ключі Словник не базового типу (str, unicode, int, long, float, bool, None) будуть проігноровані, замість того, щоб викликати виключення TypeError.
+** Якщо ensure_ascii = True, все не-ASCII символи у висновку будуть виведені послідовностями \ uXXXX, і результатом буде рядок, що містить тільки ASCII символи. Якщо ensure_ascii = False, рядки запишуться як є.
+** Якщо check_circular = False, то перевірка циклічних посилань буде пропущена, а такі посилання будуть викликати OverflowError.
+** Якщо allow_nan = False, при спробі серіалізувати значення з коми, що виходить за допустимі межі, буде викликатися ValueError (nan, inf, -inf) в суворій відповідності зі специфікацією JSON, замість того, щоб використовувати еквіваленти з JavaScript (NaN, Infinity, -Infinity ).
+** Якщо indent є невід'ємним числом, то масиви і об'єкти в JSON будуть виводитися з цим рівнем відступу. Якщо рівень відступу 0, негативний або "", то замість цього просто використовуватимуться нові рядки. Значення за замовчуванням None відображає найбільш компактне уявлення. Якщо indent - рядок, то вона і буде використовуватися в якості відступу.
+** Якщо sort_keys = True, то ключі виведеного словника будуть відсортовані.
+* json.dumps (obj, skipkeys = False, ensure_ascii = True, check_circular = True, allow_nan = True, cls = None, indent = None, separators = None, default = None, sort_keys = False, ** kw) - серіалізуются obj в рядок JSON-формату.
+Аргументи мають те ж значення, що і для dump ().
+* json.load (fp, cls = None, object_hook = None, parse_float = None, parse_int = None, parse_constant = None, object_pairs_hook = None, ** kw) – десеріалізує JSON з fp.
+** object_hook - опціональна функція, яка застосовується до результату декодування об'єкта (dict). Використовуватися буде значення, яке цієї функцією, а не отриманий словник.
+** object_pairs_hook - опціональна функція, яка застосовується до результату декодування об'єкта з певною послідовністю пар ключ / значення. Буде використаний результат, що повертається функцією, замість справжнього словника. Якщо заданий так само object_hook, то пріоритет віддається object_pairs_hook.
+** parse_float, якщо визначений, буде викликаний для кожного значення JSON з плаваючою точкою. За замовчуванням, це еквівалентно float (num_str).
+** parse_int, якщо визначений, буде викликаний для рядка JSON з числовим значенням. За замовчуванням еквівалентно int (num_str).
+** parse_constant, якщо визначений, буде викликаний для наступних рядків: "-Infinity", "Infinity", "NaN". Може бути використано для порушення винятків при виявленні помилкових чисел JSON. Якщо не вдасться десеріалізувати JSON, буде порушено виняток ValueError.
+* json.loads (s, encoding = None, cls = None, object_hook = None, parse_float = None, parse_int = None, parse_constant = None, object_pairs_hook = None,** kw) - десеріалізует s (екземпляр str, що містить документ JSON) в об'єкт Python.
+Інші аргументи аналогічні аргументам в load ().
+
 
 ==Структури даних стандартної бібліотеки та рекомандації по їх підбору==
 * List - структура даних, яка містить впорядкований набір елементів.
