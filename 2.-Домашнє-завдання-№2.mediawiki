@@ -111,4 +111,5 @@
 * Щоб записати XML-дані, що містяться в об'єкті ElementTree, можна скористатися методом write. Наприклад, <code>tree.write('output.xml')</code> запише XML-дані в файл з назвою 'output.xml'.
 * Якщо ж замість об'єкта класу ElementTree, в нас є об'єкт класу Element, то <code>tree = ElementTree(element)</code> створить дерево, коренем якого є element, а <code>tree.write('output.xml')</code> запише це дерево в файл.
 ==Структури даних стандартної бібліотеки та рекомандації по їх підбору==
-див. data_types.png в images
+див. <a href="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png">data_types.png</a> в images
+<img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png" />
