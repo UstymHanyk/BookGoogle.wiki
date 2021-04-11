@@ -38,11 +38,11 @@
     │   └───method
     └───search
         ├───query
-        ├───results-start (integer)
-        ├───results-end (integer)
-        ├───total-results (integer)
+        ├───results-start - порядковий номер першої книги на сторінці (integer)
+        ├───results-end - порядковий номер останньої книги на сторінці (integer)
+        ├───total-results - кількість книг на сторінці, тобто кількість дітей xml-елемента results, (integer)
         ├───source (string)
-        ├───query-time-seconds (real number)
+        ├───query-time-seconds - час, який сервер витратив на обробку запиту (real number)
         └───results
             ├───work
             │    ├───id (integer)
