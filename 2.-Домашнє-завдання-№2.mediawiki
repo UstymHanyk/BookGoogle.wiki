@@ -119,4 +119,11 @@
 
 ==Структури даних стандартної бібліотеки та рекомандації по їх підбору==
 * List - структура даних, яка містить впорядкований набір елементів.
+* Set - невпорядкована множина з відмнних хешованих елементів.
+* Dict - розділяє хешовані значення за 
+* Default dict - 
+* Deque - 
+* Heapq - 
+* Counter - 
+* Bisect - 
 <img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/data_types.png" />
