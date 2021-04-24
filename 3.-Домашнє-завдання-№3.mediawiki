@@ -1,3 +1,6 @@
 ==Опис ADT==
-==Даграма структури даних==
+
+==Діаграма структури даних==
+<img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/list_diagram.svg" />
+
 ==Діаграма ADT==
