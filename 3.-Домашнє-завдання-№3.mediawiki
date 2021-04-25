@@ -1,6 +1,8 @@
 ==Опис ADT==
 
 ==Діаграма структури даних==
-<img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/list_diagram.svg" />
+Для реалізації свого ADT ми використовуємо *list* (структура даних - динамічний масив) зі стандартної бібліотеки Python.
+<br />Діаграма класу цієї структури даних:
+<br /><img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/list_diagram.svg" width="2000" />
 
 ==Діаграма ADT==
