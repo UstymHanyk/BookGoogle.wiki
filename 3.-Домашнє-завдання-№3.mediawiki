@@ -22,6 +22,7 @@
 ==Діаграма структури даних==
 Для реалізації свого ADT ми використовуємо *list* (структура даних - динамічний масив) зі стандартної бібліотеки Python.
 <br />Діаграма класу цієї структури даних:
-<br /><img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/list_diagram.svg" width="2000" />
+<br /><img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/list_diagram.svg" />
 
-==Діаграма ADT==
+==Діаграми Review та ReviewList ADT==
+<img src="https://raw.githubusercontent.com/UstymHanyk/BookGoogle/main/images/adt_diagrams.png" />
